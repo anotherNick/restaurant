@@ -210,3 +210,17 @@ tr:nth-child(odd) {
     text-align: center;
 
 }
+
+#about {
+
+    text-align: center;
+    color: var(--primary-light);
+    width: 750px;
+
+}
+
+#about img {
+
+    width: 250px;
+
+}

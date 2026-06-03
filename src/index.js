@@ -4,8 +4,7 @@ import menuPage from "./pages/menu.js";
 import aboutPage from "./pages/about.js";
 
 const contentDiv = document.querySelector('#content');
-const defaultContent = homePage();
-contentDiv.append(defaultContent);
+contentDiv.append(homePage());
 
 const homeBtn = document.querySelector('#home-button');
 homeBtn.addEventListener('click', () => {

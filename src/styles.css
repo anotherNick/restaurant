@@ -172,3 +172,41 @@ tr:nth-child(odd) {
     background-color: var(--secondary-dark);
 
 }
+
+#menu {
+
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+
+    color: var(--tertiary-light);
+
+}
+
+#menu h2 {
+
+    color: var(--tertiary-dark);
+
+}
+
+#menu img {
+
+    width: 200px;
+
+}
+
+#menu p {
+
+    margin-bottom: 32px;
+    text-align: center;
+
+}
+
+.menu-price {
+
+    display: block;
+    margin-top: 16px;
+    color: var(--secondary-light);
+    text-align: center;
+
+}
